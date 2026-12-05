@@ -1,4 +1,4 @@
-# E-commerce-Employee-Database-Mangement
+# E-commerce-Database-Mangement
 # 🛒 E-Commerce Sales & Customer Analytics System (SQL Project)
 
 ## Project Overview
